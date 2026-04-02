@@ -1,0 +1,97 @@
+customer_id,customer_name,billing_month,segment,service_type,billable_usage_gb,actual_uptime_pct,sla_uptime_target_pct,expected_invoice_amount,actual_invoice_amount,sla_credit_pct,sla_credit_amount,adjusted_revenue,billing_discrepancy_flag
+1001,AeroConnect Airlines,2025-01,Aviation,Managed WAN,7947.2,99.597,99.7,128762.4,128762.4,0.05,6438.12,122324.28,False
+1001,AeroConnect Airlines,2025-02,Aviation,Managed WAN,8687.7,99.804,99.7,132094.65,132094.65,0.0,0.0,132094.65,False
+1001,AeroConnect Airlines,2025-03,Aviation,Managed WAN,9598.0,99.854,99.7,136191.0,131949.31,0.0,0.0,131949.31,True
+1001,AeroConnect Airlines,2025-04,Aviation,Managed WAN,7147.4,99.764,99.7,125163.3,126988.94,0.0,0.0,126988.94,True
+1001,AeroConnect Airlines,2025-05,Aviation,Managed WAN,5893.7,99.802,99.7,120000.0,121516.7,0.0,0.0,121516.7,True
+1001,AeroConnect Airlines,2025-06,Aviation,Managed WAN,4784.0,99.947,99.7,120000.0,120000.0,0.0,0.0,120000.0,False
+1001,AeroConnect Airlines,2025-07,Aviation,Managed WAN,6435.4,99.927,99.7,121959.3,121959.3,0.0,0.0,121959.3,False
+1001,AeroConnect Airlines,2025-08,Aviation,Managed WAN,6064.5,97.927,99.7,120290.25,120290.25,0.15,18043.54,102246.71,False
+1001,AeroConnect Airlines,2025-09,Aviation,Managed WAN,8733.2,99.957,99.7,132299.4,132299.4,0.0,0.0,132299.4,False
+1001,AeroConnect Airlines,2025-10,Aviation,Managed WAN,5338.5,99.7,99.7,120000.0,120000.0,0.0,0.0,120000.0,False
+1001,AeroConnect Airlines,2025-11,Aviation,Managed WAN,6522.6,99.906,99.7,122351.7,122351.7,0.0,0.0,122351.7,False
+1001,AeroConnect Airlines,2025-12,Aviation,Managed WAN,9541.1,98.669,99.7,135934.95,139935.21,0.15,20990.28,118944.93,True
+1002,NorthSea Maritime,2025-01,Maritime,LEO Connectivity,4874.8,99.509,99.5,95561.6,95561.6,0.0,0.0,95561.6,False
+1002,NorthSea Maritime,2025-02,Maritime,LEO Connectivity,2910.6,98.499,99.5,95000.0,100409.07,0.15,15061.36,85347.71,True
+1002,NorthSea Maritime,2025-03,Maritime,LEO Connectivity,5112.4,98.317,99.5,96630.8,96630.8,0.15,14494.62,82136.18,False
+1002,NorthSea Maritime,2025-04,Maritime,LEO Connectivity,6308.0,99.595,99.5,102011.0,105364.35,0.0,0.0,105364.35,True
+1002,NorthSea Maritime,2025-05,Maritime,LEO Connectivity,4135.2,99.546,99.5,95000.0,95000.0,0.0,0.0,95000.0,False
+1002,NorthSea Maritime,2025-06,Maritime,LEO Connectivity,3776.7,99.794,99.5,95000.0,95000.0,0.0,0.0,95000.0,False
+1002,NorthSea Maritime,2025-07,Maritime,LEO Connectivity,7141.9,99.841,99.5,105763.55,105763.55,0.0,0.0,105763.55,False
+1002,NorthSea Maritime,2025-08,Maritime,LEO Connectivity,3803.0,99.547,99.5,95000.0,95000.0,0.0,0.0,95000.0,False
+1002,NorthSea Maritime,2025-09,Maritime,LEO Connectivity,7056.3,99.519,99.5,105378.35,105378.35,0.0,0.0,105378.35,False
+1002,NorthSea Maritime,2025-10,Maritime,LEO Connectivity,3959.8,99.577,99.5,95000.0,95000.0,0.0,0.0,95000.0,False
+1002,NorthSea Maritime,2025-11,Maritime,LEO Connectivity,5298.4,99.962,99.5,97467.8,97467.8,0.0,0.0,97467.8,False
+1002,NorthSea Maritime,2025-12,Maritime,LEO Connectivity,6463.5,99.922,99.5,102710.75,102710.75,0.0,0.0,102710.75,False
+1003,GovSat Secure,2025-01,Government,Managed WAN,12562.0,99.977,99.9,196029.0,196029.0,0.0,0.0,196029.0,False
+1003,GovSat Secure,2025-02,Government,Managed WAN,16134.1,99.948,99.9,212103.45,212103.45,0.0,0.0,212103.45,False
+1003,GovSat Secure,2025-03,Government,Managed WAN,7476.3,99.94,99.9,180000.0,180000.0,0.0,0.0,180000.0,False
+1003,GovSat Secure,2025-04,Government,Managed WAN,14646.3,99.957,99.9,205408.35,205408.35,0.0,0.0,205408.35,False
+1003,GovSat Secure,2025-05,Government,Managed WAN,10485.2,99.875,99.9,186683.4,186683.4,0.05,9334.17,177349.23,False
+1003,GovSat Secure,2025-06,Government,Managed WAN,5816.3,99.906,99.9,180000.0,180000.0,0.0,0.0,180000.0,False
+1003,GovSat Secure,2025-07,Government,Managed WAN,7151.4,99.911,99.9,180000.0,180000.0,0.0,0.0,180000.0,False
+1003,GovSat Secure,2025-08,Government,Managed WAN,8619.8,99.885,99.9,180000.0,180000.0,0.05,9000.0,171000.0,False
+1003,GovSat Secure,2025-09,Government,Managed WAN,6453.7,99.965,99.9,180000.0,180000.0,0.0,0.0,180000.0,False
+1003,GovSat Secure,2025-10,Government,Managed WAN,7186.5,98.794,99.9,180000.0,177641.03,0.15,26646.15,150994.88,True
+1003,GovSat Secure,2025-11,Government,Managed WAN,10375.1,99.935,99.9,186187.95,186901.54,0.0,0.0,186901.54,False
+1003,GovSat Secure,2025-12,Government,Managed WAN,8815.8,99.894,99.9,180000.0,180000.0,0.05,9000.0,171000.0,False
+1004,Polar Energy Remote Ops,2025-01,Energy,Managed WAN,3637.8,99.863,99.6,85000.0,86989.58,0.0,0.0,86989.58,True
+1004,Polar Energy Remote Ops,2025-02,Energy,Managed WAN,5320.5,98.55,99.6,89817.25,89817.25,0.15,13472.59,76344.66,False
+1004,Polar Energy Remote Ops,2025-03,Energy,Managed WAN,4269.8,99.832,99.6,85089.1,85089.1,0.0,0.0,85089.1,False
+1004,Polar Energy Remote Ops,2025-04,Energy,Managed WAN,4432.3,99.716,99.6,85820.35,85820.35,0.0,0.0,85820.35,False
+1004,Polar Energy Remote Ops,2025-05,Energy,Managed WAN,4973.3,97.83,99.6,88254.85,88254.85,0.15,13238.23,75016.62,False
+1004,Polar Energy Remote Ops,2025-06,Energy,Managed WAN,3673.3,99.934,99.6,85000.0,85000.0,0.0,0.0,85000.0,False
+1004,Polar Energy Remote Ops,2025-07,Energy,Managed WAN,7834.5,99.957,99.6,101130.25,101130.25,0.0,0.0,101130.25,False
+1004,Polar Energy Remote Ops,2025-08,Energy,Managed WAN,5574.0,99.22,99.6,90958.0,90958.0,0.1,9095.8,81862.2,False
+1004,Polar Energy Remote Ops,2025-09,Energy,Managed WAN,4864.3,99.916,99.6,87764.35,89698.17,0.0,0.0,89698.17,True
+1004,Polar Energy Remote Ops,2025-10,Energy,Managed WAN,4032.1,99.871,99.6,85000.0,85000.0,0.0,0.0,85000.0,False
+1004,Polar Energy Remote Ops,2025-11,Energy,Managed WAN,8109.2,98.238,99.6,102366.4,102366.4,0.15,15354.96,87011.44,False
+1004,Polar Energy Remote Ops,2025-12,Energy,Managed WAN,7824.9,99.725,99.6,101087.05,101087.05,0.0,0.0,101087.05,False
+1005,Arctic Logistics,2025-01,Logistics,LEO Connectivity,3429.3,99.517,99.5,70000.0,70000.0,0.0,0.0,70000.0,False
+1005,Arctic Logistics,2025-02,Logistics,LEO Connectivity,5618.0,99.792,99.5,79531.0,79531.0,0.0,0.0,79531.0,False
+1005,Arctic Logistics,2025-03,Logistics,LEO Connectivity,4012.6,99.978,99.5,72306.7,66924.33,0.0,0.0,66924.33,True
+1005,Arctic Logistics,2025-04,Logistics,LEO Connectivity,4597.7,99.522,99.5,74939.65,73215.48,0.0,0.0,73215.48,True
+1005,Arctic Logistics,2025-05,Logistics,LEO Connectivity,6021.0,99.854,99.5,81344.5,81344.5,0.0,0.0,81344.5,False
+1005,Arctic Logistics,2025-06,Logistics,LEO Connectivity,3665.1,99.638,99.5,70742.95,70742.95,0.0,0.0,70742.95,False
+1005,Arctic Logistics,2025-07,Logistics,LEO Connectivity,4691.9,99.961,99.5,75363.55,75363.55,0.0,0.0,75363.55,False
+1005,Arctic Logistics,2025-08,Logistics,LEO Connectivity,2923.8,99.969,99.5,70000.0,70000.0,0.0,0.0,70000.0,False
+1005,Arctic Logistics,2025-09,Logistics,LEO Connectivity,4663.5,99.825,99.5,75235.75,75235.75,0.0,0.0,75235.75,False
+1005,Arctic Logistics,2025-10,Logistics,LEO Connectivity,3754.7,99.955,99.5,71146.15,71146.15,0.0,0.0,71146.15,False
+1005,Arctic Logistics,2025-11,Logistics,LEO Connectivity,3704.9,99.51,99.5,70922.05,70922.05,0.0,0.0,70922.05,False
+1005,Arctic Logistics,2025-12,Logistics,LEO Connectivity,2423.4,99.628,99.5,70000.0,70000.0,0.0,0.0,70000.0,False
+1006,Maple Retail WAN,2025-01,Retail,LEO Connectivity,6251.6,99.134,99.4,78507.2,78507.2,0.05,3925.36,74581.84,False
+1006,Maple Retail WAN,2025-02,Retail,LEO Connectivity,2100.0,99.6,99.4,65000.0,65000.0,0.0,0.0,65000.0,False
+1006,Maple Retail WAN,2025-03,Retail,LEO Connectivity,3487.0,99.404,99.4,66066.5,66066.5,0.0,0.0,66066.5,False
+1006,Maple Retail WAN,2025-04,Retail,LEO Connectivity,5199.7,99.832,99.4,73773.65,73773.65,0.0,0.0,73773.65,False
+1006,Maple Retail WAN,2025-05,Retail,LEO Connectivity,3741.4,99.747,99.4,67211.3,67211.3,0.0,0.0,67211.3,False
+1006,Maple Retail WAN,2025-06,Retail,LEO Connectivity,4376.8,99.558,99.4,70070.6,70070.6,0.0,0.0,70070.6,False
+1006,Maple Retail WAN,2025-07,Retail,LEO Connectivity,3000.9,99.76,99.4,65000.0,65000.0,0.0,0.0,65000.0,False
+1006,Maple Retail WAN,2025-08,Retail,LEO Connectivity,6680.1,99.741,99.4,80435.45,80435.45,0.0,0.0,80435.45,False
+1006,Maple Retail WAN,2025-09,Retail,LEO Connectivity,4210.7,99.749,99.4,69323.15,69323.15,0.0,0.0,69323.15,False
+1006,Maple Retail WAN,2025-10,Retail,LEO Connectivity,2000.0,99.67,99.4,65000.0,65000.0,0.0,0.0,65000.0,False
+1006,Maple Retail WAN,2025-11,Retail,LEO Connectivity,2485.8,99.698,99.4,65000.0,65000.0,0.0,0.0,65000.0,False
+1006,Maple Retail WAN,2025-12,Retail,LEO Connectivity,3254.5,99.777,99.4,65020.25,66751.42,0.0,0.0,66751.42,True
+1007,Frontier Mining,2025-01,Mining,Managed WAN,2848.9,99.822,99.5,90000.0,86853.7,0.0,0.0,86853.7,True
+1007,Frontier Mining,2025-02,Mining,Managed WAN,5419.6,98.185,99.5,94138.2,94138.2,0.15,14120.73,80017.47,False
+1007,Frontier Mining,2025-03,Mining,Managed WAN,4816.8,99.706,99.5,91425.6,91425.6,0.0,0.0,91425.6,False
+1007,Frontier Mining,2025-04,Mining,Managed WAN,2100.0,99.852,99.5,90000.0,92960.77,0.0,0.0,92960.77,True
+1007,Frontier Mining,2025-05,Mining,Managed WAN,4035.5,99.515,99.5,90000.0,90000.0,0.0,0.0,90000.0,False
+1007,Frontier Mining,2025-06,Mining,Managed WAN,6157.5,99.724,99.5,97458.75,92906.23,0.0,0.0,92906.23,True
+1007,Frontier Mining,2025-07,Mining,Managed WAN,2986.9,99.595,99.5,90000.0,90000.0,0.0,0.0,90000.0,False
+1007,Frontier Mining,2025-08,Mining,Managed WAN,3296.2,98.13,99.5,90000.0,89016.62,0.15,13352.49,75664.13,False
+1007,Frontier Mining,2025-09,Mining,Managed WAN,5886.4,99.72,99.5,96238.8,96238.8,0.0,0.0,96238.8,False
+1007,Frontier Mining,2025-10,Mining,Managed WAN,5217.8,99.565,99.5,93230.1,93230.1,0.0,0.0,93230.1,False
+1007,Frontier Mining,2025-11,Mining,Managed WAN,8547.5,98.586,99.5,108213.75,108213.75,0.15,16232.06,91981.69,False
+1007,Frontier Mining,2025-12,Mining,Managed WAN,5668.9,99.75,99.5,95260.05,100214.36,0.0,0.0,100214.36,True
+1008,TrueNorth Telecom Backhaul,2025-01,Telecom,Ka-Band Capacity,8561.9,99.792,99.8,154778.55,154778.55,0.05,7738.93,147039.62,False
+1008,TrueNorth Telecom Backhaul,2025-02,Telecom,Ka-Band Capacity,6639.9,99.85,99.8,150000.0,150000.0,0.0,0.0,150000.0,False
+1008,TrueNorth Telecom Backhaul,2025-03,Telecom,Ka-Band Capacity,9177.3,98.287,99.8,157547.85,157547.85,0.15,23632.18,133915.67,False
+1008,TrueNorth Telecom Backhaul,2025-04,Telecom,Ka-Band Capacity,7668.8,99.865,99.8,150759.6,150759.6,0.0,0.0,150759.6,False
+1008,TrueNorth Telecom Backhaul,2025-05,Telecom,Ka-Band Capacity,4821.0,99.884,99.8,150000.0,150000.0,0.0,0.0,150000.0,False
+1008,TrueNorth Telecom Backhaul,2025-06,Telecom,Ka-Band Capacity,8373.5,99.916,99.8,153930.75,150020.35,0.0,0.0,150020.35,True
+1008,TrueNorth Telecom Backhaul,2025-07,Telecom,Ka-Band Capacity,7184.9,99.777,99.8,150000.0,150000.0,0.05,7500.0,142500.0,False
+1008,TrueNorth Telecom Backhaul,2025-08,Telecom,Ka-Band Capacity,6829.6,99.481,99.8,150000.0,153262.59,0.1,15326.26,137936.33,True
+1008,TrueNorth Telecom Backhaul,2025-09,Telecom,Ka-Band Capacity,8821.6,99.896,99.8,155947.2,155947.2,0.0,0.0,155947.2,False
+1008,TrueNorth Telecom Backhaul,2025-10,Telecom,Ka-Band Capacity,7995.6,99.859,99.8,152230.2,152230.2,0.0,0.0,152230.2,False
+1008,TrueNorth Telecom Backhaul,2025-11,Telecom,Ka-Band Capacity,8427.4,99.791,99.8,154173.3,154173.3,0.05,7708.66,146464.64,False
+1008,TrueNorth Telecom Backhaul,2025-12,Telecom,Ka-Band Capacity,7957.0,99.784,99.8,152056.5,157695.52,0.05,7884.78,149810.74,True

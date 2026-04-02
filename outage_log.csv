@@ -1,0 +1,24 @@
+incident_id,customer_id,customer_name,billing_month,root_cause,downtime_minutes,actual_uptime_pct,sla_uptime_target_pct
+INC-1001-01,1001,AeroConnect Airlines,2025-01,Weather event,174,99.597,99.7
+INC-1001-08,1001,AeroConnect Airlines,2025-08,Network congestion,895,97.927,99.7
+INC-1001-12,1001,AeroConnect Airlines,2025-12,Weather event,574,98.669,99.7
+INC-1002-02,1002,NorthSea Maritime,2025-02,Network congestion,648,98.499,99.5
+INC-1002-03,1002,NorthSea Maritime,2025-03,Weather event,727,98.317,99.5
+INC-1003-05,1003,GovSat Secure,2025-05,Network congestion,54,99.875,99.9
+INC-1003-08,1003,GovSat Secure,2025-08,Ground station issue,49,99.885,99.9
+INC-1003-10,1003,GovSat Secure,2025-10,Network congestion,520,98.794,99.9
+INC-1003-12,1003,GovSat Secure,2025-12,Network congestion,45,99.894,99.9
+INC-1004-02,1004,Polar Energy Remote Ops,2025-02,Ground station issue,626,98.55,99.6
+INC-1004-05,1004,Polar Energy Remote Ops,2025-05,Network congestion,937,97.83,99.6
+INC-1004-08,1004,Polar Energy Remote Ops,2025-08,Network congestion,336,99.22,99.6
+INC-1004-11,1004,Polar Energy Remote Ops,2025-11,Weather event,761,98.238,99.6
+INC-1006-01,1006,Maple Retail WAN,2025-01,Weather event,374,99.134,99.4
+INC-1007-02,1007,Frontier Mining,2025-02,Network congestion,784,98.185,99.5
+INC-1007-08,1007,Frontier Mining,2025-08,Network congestion,807,98.13,99.5
+INC-1007-11,1007,Frontier Mining,2025-11,Ground station issue,610,98.586,99.5
+INC-1008-01,1008,TrueNorth Telecom Backhaul,2025-01,Scheduled maintenance overrun,89,99.792,99.8
+INC-1008-03,1008,TrueNorth Telecom Backhaul,2025-03,Weather event,740,98.287,99.8
+INC-1008-07,1008,TrueNorth Telecom Backhaul,2025-07,Ground station issue,96,99.777,99.8
+INC-1008-08,1008,TrueNorth Telecom Backhaul,2025-08,Ground station issue,224,99.481,99.8
+INC-1008-11,1008,TrueNorth Telecom Backhaul,2025-11,Ground station issue,90,99.791,99.8
+INC-1008-12,1008,TrueNorth Telecom Backhaul,2025-12,Network congestion,93,99.784,99.8

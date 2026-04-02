@@ -1,0 +1,9 @@
+customer_id,customer_name,segment,sla_uptime_target_pct,base_mrr,service_type
+1001,AeroConnect Airlines,Aviation,99.7,120000,Managed WAN
+1002,NorthSea Maritime,Maritime,99.5,95000,LEO Connectivity
+1003,GovSat Secure,Government,99.9,180000,Managed WAN
+1004,Polar Energy Remote Ops,Energy,99.6,85000,Managed WAN
+1005,Arctic Logistics,Logistics,99.5,70000,LEO Connectivity
+1006,Maple Retail WAN,Retail,99.4,65000,LEO Connectivity
+1007,Frontier Mining,Mining,99.5,90000,Managed WAN
+1008,TrueNorth Telecom Backhaul,Telecom,99.8,150000,Ka-Band Capacity
